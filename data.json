@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "title": "Strategy & Consulting",
+      "desc": "Clarity-driven roadmaps to align teams, reduce risk, and accelerate growth.",
+      "icon": "📈"
+    },
+    {
+      "title": "Brand & Experience",
+      "desc": "Luxury-grade design systems, websites, and interfaces people trust.",
+      "icon": "✨"
+    },
+    {
+      "title": "Engineering",
+      "desc": "Robust, scalable builds with performance and security at the core.",
+      "icon": "⚙️"
+    },
+    {
+      "title": "Growth & Analytics",
+      "desc": "Data pipelines, experimentation, and insights that drive decisions.",
+      "icon": "📊"
+    },
+    {
+      "title": "Content & Creative",
+      "desc": "Premium storytelling, motion, and visuals that elevate your brand.",
+      "icon": "🎬"
+    },
+    {
+      "title": "Support & Care",
+      "desc": "White-glove support with proactive monitoring and SLAs.",
+      "icon": "🤝"
+    }
+  ]
+}

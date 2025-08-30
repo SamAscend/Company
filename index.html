@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Company — Elegant & Glamour</title>
+
+  <!-- Tailwind via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- SEO basics -->
+  <meta name="description" content="Your Company — premium solutions with elegant and glamour design."/>
+  <meta name="theme-color" content="#0b0b0d"/>
+</head>
+<body class="bg-[#0b0b0d] text-white selection:bg-zinc-400/30 selection:text-zinc-100">
+
+  <!-- ===== Navbar ===== -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-40 bg-[#0b0b0d]/60 backdrop-blur-md border-b border-zinc-400/40 transition-all">
+    <nav class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2">
+        <span class="inline-block h-8 w-8 rounded-full bg-gradient-to-tr from-zinc-500 to-zinc-300 ring-2 ring-zinc-400/50"></span>
+        <span class="text-lg font-semibold tracking-wide text-zinc-300">Your Company</span>
+      </a>
+
+      <!-- Desktop menu -->
+      <ul class="hidden md:flex items-center gap-8 font-medium">
+        <li><a data-nav href="#home" class="hover:text-zinc-300 transition">Home</a></li>
+        <li><a data-nav href="#about" class="hover:text-zinc-300 transition">About</a></li>
+        <li><a data-nav href="#services" class="hover:text-zinc-300 transition">Services</a></li>
+        <li><a data-nav href="#contact" class="hover:text-zinc-300 transition">Contact</a></li>
+      </ul>
+
+      <!-- Mobile toggler -->
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg border border-zinc-400/40 hover:bg-zinc-400/10 transition">
+        <span class="sr-only">Toggle Menu</span>
+        ☰
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="md:hidden max-w-7xl mx-auto px-5 pb-4 hidden">
+      <ul class="grid gap-2 text-sm font-medium">
+        <li><a data-nav href="#home" class="block py-2 hover:text-zinc-300">Home</a></li>
+        <li><a data-nav href="#about" class="block py-2 hover:text-zinc-300">About</a></li>
+        <li><a data-nav href="#services" class="block py-2 hover:text-zinc-300">Services</a></li>
+        <li><a data-nav href="#contact" class="block py-2 hover:text-zinc-300">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="home" class="relative pt-28 overflow-hidden bg-gradient-to-b from-[#0b0b0d] via-neutral-900 to-[#0b0b0d]">
+    <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-center min-h-[80svh]">
+      <div class="space-y-6 reveal">
+        <p class="uppercase tracking-[0.35em] text-xs text-zinc-300/80">Premium Solutions</p>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+          Elegant Technology
+          <span class="bg-gradient-to-r from-zinc-400 to-zinc-200 bg-clip-text text-transparent">for Your Business</span>
+        </h1>
+        <p class="text-gray-300 max-w-xl">
+          We bring luxury-grade design and robust engineering together—
+          helping brands grow with confidence, clarity, and class.
+        </p>
+        <div class="flex gap-4 pt-2">
+          <a href="#services" class="px-6 py-3 bg-zinc-300 text-black font-semibold rounded-lg shadow hover:bg-zinc-200 transition">Explore Services</a>
+          <a href="#contact" class="px-6 py-3 border border-zinc-400 text-zinc-300 font-semibold rounded-lg hover:bg-zinc-300 hover:text-black transition">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="relative reveal">
+        <img src="assets/img/mockup.png" alt="Product Mockup"
+             class="w-full max-w-[520px] mx-auto drop-shadow-2xl rotate-2 rounded-2xl ring-1 ring-zinc-400/30 bg-neutral-900/40"/>
+        <div class="absolute -inset-6 -z-10 bg-zinc-400/20 blur-3xl rounded-full"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section py-24 bg-[#0b0b0d]">
+    <div class="max-w-7xl mx-auto px-5 grid lg:grid-cols-2 gap-12 items-center">
+      <div class="reveal">
+        <h2 class="text-3xl font-bold text-zinc-300">About Us</h2>
+        <p class="text-gray-300 mt-4">
+          Your Company blends strategic thinking, cutting-edge technology,
+          and a refined aesthetic to create products and experiences that feel truly premium.
+        </p>
+        <ul class="mt-8 grid gap-3 text-gray-200">
+          <li class="li-check">Bespoke solutions & tailored strategy</li>
+          <li class="li-check">Attention to detail, luxury-grade polish</li>
+          <li class="li-check">Transparent communication & fast iteration</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="bg-neutral-900/60 p-8 rounded-2xl border border-zinc-400/30">
+          <h3 class="text-xl font-semibold text-zinc-300 mb-4">Our Values</h3>
+          <p class="text-gray-300">
+            Excellence, integrity, and design that sparks trust.
+            We obsess over the details so you can focus on the vision.
+          </p>
+          <div class="mt-6 grid sm:grid-cols-3 gap-4 text-center">
+            <div>
+              <div class="text-3xl font-extrabold bg-gradient-to-r from-zinc-300 to-zinc-100 bg-clip-text text-transparent">+120</div>
+              <div class="text-xs uppercase tracking-widest text-gray-400">Projects</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold bg-gradient-to-r from-zinc-300 to-zinc-100 bg-clip-text text-transparent">15</div>
+              <div class="text-xs uppercase tracking-widest text-gray-400">Industries</div>
+            </div>
+            <div>
+              <div class="text-3xl font-extrabold bg-gradient-to-r from-zinc-300 to-zinc-100 bg-clip-text text-transparent">98%</div>
+              <div class="text-xs uppercase tracking-widest text-gray-400">Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section id="services" class="section py-24 bg-neutral-950">
+    <div class="max-w-7xl mx-auto px-5">
+      <h2 class="text-3xl font-bold text-center text-zinc-300">Services</h2>
+      <p class="text-center text-gray-300 mt-3 max-w-2xl mx-auto">
+        Data di-load dari <code>data.json</code> agar mudah diupdate tanpa menyentuh HTML.
+      </p>
+      <div id="servicesGrid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- JS inject cards -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section py-24 bg-[#0b0b0d]">
+    <div class="max-w-3xl mx-auto px-5">
+      <h2 class="text-3xl font-bold text-center text-zinc-300">Contact</h2>
+      <form id="contactForm" class="mt-10 grid gap-4 bg-neutral-900/60 p-6 rounded-2xl border border-zinc-400/30">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <input class="input bg-[#0b0b0d] border border-zinc-400/30 text-white placeholder-gray-500" type="text" name="name" placeholder="Your Name" required/>
+          <input class="input bg-[#0b0b0d] border border-zinc-400/30 text-white placeholder-gray-500" type="email" name="email" placeholder="Your Email" required/>
+        </div>
+        <input class="input bg-[#0b0b0d] border border-zinc-400/30 text-white placeholder-gray-500" type="text" name="subject" placeholder="Subject"/>
+        <textarea class="input bg-[#0b0b0d] border border-zinc-400/30 text-white placeholder-gray-500 min-h-[140px]" name="message" placeholder="Message" required></textarea>
+
+        <div class="flex items-center gap-3">
+          <button class="px-6 py-3 bg-zinc-300 text-black font-semibold rounded-lg hover:bg-zinc-200 transition" type="submit">Send Message</button>
+          <span id="formStatus" class="text-sm text-gray-400"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="border-t border-zinc-400/30 bg-[#0b0b0d]">
+    <div class="max-w-7xl mx-auto px-5 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-gray-400">© <span id="year"></span> <span class="text-zinc-300">Your Company</span>. All rights reserved.</p>
+      <a href="#home" id="backTop" class="px-4 py-2 border border-zinc-400/40 rounded-lg text-zinc-300 hover:bg-zinc-300 hover:text-black transition text-sm">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
